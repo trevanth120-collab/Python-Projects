@@ -77,7 +77,7 @@ project-02_blackjack_game/
 ├── README.md
 └── screenshots/
     └── output.png
-
+```
 
 ## Author
-T Revanth
+Revanth
