@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Test PDF files
+sample*.pdf
+
+# Generated output
+output/
