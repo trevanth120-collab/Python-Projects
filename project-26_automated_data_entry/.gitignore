@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+
+# Generated execution report
+execution_report.csv
+
+# Temporary files
+*.log
