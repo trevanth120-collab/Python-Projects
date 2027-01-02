@@ -11,7 +11,7 @@ The project demonstrates how repetitive manual data-entry tasks can be automated
 A screen recording demonstrating automated Excel data entry,
 Chrome browser interaction, and successful form submissions.
 
-Demo video: `project-26_automated_data_entry_demo.mp4`
+Demo video: [▶ Watch Project Demo](./project-26_automated_data_entry_demo.mp4)
 
 ## Features
 
